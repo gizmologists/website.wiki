@@ -1,5 +1,3 @@
-# Admin Interface
-
 The Gizmologists website uses the default admin interface.  If you have not been there before, it may be found at [/admin/](http://gizmologists.herokuapp.com/admin/) on the website.
 
 ## Getting an Admin Account
