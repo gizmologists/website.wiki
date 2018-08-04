@@ -28,7 +28,9 @@ When development is done (or you want help/review), switch to your branch and su
 The pull request should be named as follows:
 #### [Closes #<ISSUE_NUMBER>] PR Title
 
-For example: `[Closes #28] Update project ordering`
+For example: `[Closes #30] Update README`
+
+You can see this example PR here: #31
 
 The terminology is important; using the closes keyword will actually close the issue for you, so you don't need to move it to done!
 
