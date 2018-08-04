@@ -5,25 +5,32 @@ For the most part, the following rules apply:
 2) Never push directly to production
 3) Test all features in master
 
-## Branches
+The branch model is as follows: the develop branch is the staging branch, where each change should be committed before going to master.  Master is then the production branch, which cannot be pushed to directly.
+
+## Contribution Steps
+### 1) Create a branch for your feature
 Each new feature that you make should be on its own descriptive branch.  Whether or not changes have already been made, get this branch with the following:
 
 ```
-git checkout master
+git checkout develop
 git pull
 git checkout -b my-branch-name
 ```
 
 Then, make changes on this page with as many commits.  To push the branch, use `git push --set-upstream origin my-branch-name`.  This command is shown if you just run `git push` as well.
 
-When development is done (or you want help/review), switch to your branch and submit a pull request in Github using the new pull request button next to the branch dropdown.  This pull request should have master as the base and your branch as the compare.  **Always ask for the webmaster's review.** 
+### 2) Submit a pull request when finished developing
 
-You *can* make another branch your base branch, not master, but that is not ideal.  This makes that branch your dependency, so if that branch gets changes that you did not account for, it can make nastier code conflicts. 
+When development is done (or you want help/review), switch to your branch and submit a pull request in Github using the new pull request button next to the branch dropdown.  This pull request should have develop as the base and your branch as the compare.  Note that you need review from the webmaster before merging.
 
-If all goes well, your pull request will be accepted by the webmaster.  Once this happens, first rebase your branch with `master` to make sure it works fine:
+You *can* make another branch your base branch, not develop, but that is not ideal.  This makes that branch your dependency, so if that branch gets changes that you did not account for, it can make nastier code conflicts. 
+
+### 3) Merge with develop
+
+If all goes well, your pull request will be accepted by the webmaster.  Once this happens, first rebase your branch with `develop` to make sure it works fine by using the following commands:
 
 ```
-git checkout master
+git checkout develop
 git pull
 git checkout my-feature-branch
 git rebase -i master
@@ -33,4 +40,7 @@ git push -f  # This force pushes, since commits were (probably) changed
 
 Make absolutely certain that the website still works after this locally!!
 
-Once this is done, merge the pull request with master.  You should probably pull the master branch locally after this and check to see it works.  Finally, submit a pull request with production as the base and master as compare and merge that.  This should be automatically deployed within 5 minutes!
+Once this is done, merge the pull request with develop, pull the development branch and make sure it works correctly.
+
+### 4) Merge with master
+Finally, submit a pull request with master as the base and develop as compare and merge that.  This should be automatically deployed within 5 minutes!
