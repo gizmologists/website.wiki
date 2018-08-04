@@ -19,6 +19,8 @@ git checkout -b my-branch-name
 
 Then, make changes on this page with as many commits.  To push the branch, use `git push --set-upstream origin my-branch-name`.  This command is shown if you just run `git push` as well.
 
+**Be sure to go into the projects tab, assign the ticket to yourself, and move it to in progress**
+
 ### 2) Submit a pull request when finished developing
 
 When development is done (or you want help/review), switch to your branch and submit a pull request in Github using the new pull request button next to the branch dropdown.  This pull request should have master as the base and your branch as the compare.  Note that you need review from the webmaster before merging.
@@ -28,7 +30,7 @@ The pull request should be named as follows:
 
 For example: `[Closes #28] Update project ordering`
 
-The terminology is important; using the closes keyword will actually close the issue for you!
+The terminology is important; using the closes keyword will actually close the issue for you, so you don't need to move it to done!
 
 You *can* make another branch your base branch, not master, but that is not ideal.  This makes that branch your dependency, so if that branch gets changes that you did not account for, it can make nastier code conflicts. 
 
