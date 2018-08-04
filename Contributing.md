@@ -23,6 +23,13 @@ Then, make changes on this page with as many commits.  To push the branch, use `
 
 When development is done (or you want help/review), switch to your branch and submit a pull request in Github using the new pull request button next to the branch dropdown.  This pull request should have develop as the base and your branch as the compare.  Note that you need review from the webmaster before merging.
 
+The pull request should be named as follows:
+#### [Fixes/Updates #<ISSUE_NUMBER>] PR Title
+
+For example: `[Fixes #28] Update project ordering`
+
+The terminology is important; fixes should be used if the related issue gets fully resolved, updates should be used if not.
+
 You *can* make another branch your base branch, not develop, but that is not ideal.  This makes that branch your dependency, so if that branch gets changes that you did not account for, it can make nastier code conflicts. 
 
 ### 3) Merge with develop
