@@ -51,4 +51,4 @@ git push -f  # This force pushes, since commits were (probably) changed
 
 Make absolutely certain that the website still works after this locally!!
 
-Once this is done, merge the pull request with master.  The changes should be deployed to the site automatically within 5 minutes, if not, contact the webmaster.
+Once this is done, merge the pull request with master and **delete the branch**.  The changes should be deployed to the site automatically within 5 minutes, if not, contact the webmaster.
