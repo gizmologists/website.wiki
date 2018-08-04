@@ -30,7 +30,7 @@ The pull request should be named as follows:
 
 For example: `[Closes #30] Update README`
 
-You can see this example PR here: #31
+You can see this example PR here: [PR number 31](https://github.com/gizmologists/website/pull/31)
 
 The terminology is important; using the closes keyword will actually close the issue for you, so you don't need to move it to done!
 
